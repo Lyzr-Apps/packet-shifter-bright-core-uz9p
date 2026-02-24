@@ -1,0 +1,28 @@
+{
+  "agent_name": "Kernel Driver Assistant Agent",
+  "agent_id": "699d8b84e92f677846f3208a",
+  "description": "Specialized Linux kernel networking expert that provides guidance on IP packet interception via netfilter hooks, sk_buff payload extraction, 160-byte packet fragmentation with sequencing headers, reassembly logic for incoming 160-byte chunks, memory management (kmalloc/kfree), and driver module lifecycle. Generates kernel C code, explains data structures, and debugs user-provided code snippets.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "result": {
+      "response_type": "string",
+      "title": "string",
+      "content": "string",
+      "kernel_version_notes": "string",
+      "warnings": "string",
+      "related_topics": "string"
+    }
+  },
+  "example_response": {
+    "result": {
+      "response_type": "Type of response: code_generation, explanation, debugging, or general",
+      "title": "Brief title summarizing the response",
+      "content": "The main response content with kernel C code, explanations, or debugging analysis. Uses markdown formatting for code blocks.",
+      "kernel_version_notes": "Kernel version compatibility notes, or empty string if not applicable",
+      "warnings": "Warnings about common pitfalls like sleeping in atomic context, memory leaks, race conditions. Empty string if none.",
+      "related_topics": "Comma-separated list of related topics the user might want to explore next"
+    }
+  }
+}
